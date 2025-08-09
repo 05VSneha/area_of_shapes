@@ -16,5 +16,11 @@ int main() {
         cin >> radius;
         area = 3.14159 * radius * radius;
         cout << "Area of circle: " << area << endl;
+  } else if (choice == 2) {
+        double length, width;
+        cout << "Enter length and width: ";
+        cin >> length >> width;
+        area = length * width;
+        cout << "Area of rectangle: " << area << endl;
 
 
