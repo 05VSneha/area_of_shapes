@@ -4,5 +4,11 @@ using namespace std;
 int main() {
     int choice;
     double area;
+ cout << "Choose a shape to calculate the area:\n";
+    cout << "1. Circle\n";
+    cout << "2. Rectangle\n";
+    cout << "3. Triangle\n";
+    cout << "Enter your choice (1-3): ";
+    cin >> choice;
 
 
