@@ -22,5 +22,16 @@ int main() {
         cin >> length >> width;
         area = length * width;
         cout << "Area of rectangle: " << area << endl;
+} else if (choice == 3) {
+        double base, height;
+        cout << "Enter base and height: ";
+        cin >> base >> height;
+        area = 0.5 * base * height;
+        cout << "Area of triangle: " << area << endl;
+    } else {
+        cout << "Invalid choice." << endl;
+    }
 
+    return 0;
+}
 
