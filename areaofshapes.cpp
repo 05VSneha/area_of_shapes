@@ -10,5 +10,11 @@ int main() {
     cout << "3. Triangle\n";
     cout << "Enter your choice (1-3): ";
     cin >> choice;
+ if (choice == 1) {
+        double radius;
+        cout << "Enter radius: ";
+        cin >> radius;
+        area = 3.14159 * radius * radius;
+        cout << "Area of circle: " << area << endl;
 
 
